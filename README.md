@@ -14,7 +14,6 @@
 |---|---|
 | **Defter** | [`proje1/Ibrahim_Alpsoy_BIL545_Veri_Madenciligi_Vize.ipynb`](proje1/Ibrahim_Alpsoy_BIL545_Veri_Madenciligi_Vize.ipynb) |
 | **Google Colab** | [Defteri Colab'da aç](https://colab.research.google.com/github/ibrahimalpsoy/veri-madenciligi/blob/main/proje1/Ibrahim_Alpsoy_BIL545_Veri_Madenciligi_Vize.ipynb) |
-| **Sunum videosu** | [Google Drive](VIDEO_LINKI) |
 
 ## Veri kümesi ve lisans
 | Alan | Bilgi |
