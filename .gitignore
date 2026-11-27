@@ -1,0 +1,13 @@
+# Veri depoya konmuyor: defter Kaggle'dan indiriyor
+*.csv
+*.zip
+# Defterin ürettiği ara dosyalar (defter her çalıştığında yeniden üretiliyor)
+*.joblib
+p1_protokol.json
+*.arff
+weka.jar
+_weka/
+# Jupyter / Colab / Python
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
